@@ -1,0 +1,17 @@
+{
+  "name": "mantle2-timelock-escrow",
+  "version": "1.0.0",
+  "description": "TimeLock Escrow contract deployment project for Mantle network",
+  "main": "hardhat.config.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:mantle-testnet": "hardhat run scripts/deploy.js --network mantleSepolia",
+    "deploy:mantle-mainnet": "hardhat run scripts/deploy.js --network mantle"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.5"
+  }
+}
